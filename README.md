@@ -1,11 +1,13 @@
-# Hi there 👋
+# Hi, I'm Jane Njeri Njuguna
 
-I'm **Jane Njeri Njuguna**, a **Data Analyst | Data Engineer | Data Scientist** passionate about turning data into insights, intelligent solutions and real-world impact.
+I'm a data professional with an interest in data analytics, data science, AI and data engineering. I enjoy working with data, exploring problems and finding ways to turn raw information into something useful.
 
-I work across **data analytics, business intelligence, machine learning, AI, and data engineering**, using tools such as Python, SQL, Power BI, PostgreSQL and cloud technologies.
+I mainly work with Python, SQL, PostgreSQL and Power BI. I've worked on projects involving data analysis, visualisation, machine learning and business intelligence.
 
-Currently, I'm deepening my skills in **data engineering — building data pipelines, working with databases, ETL/ELT, cloud platforms and scalable data systems.**
+I'm currently spending more time learning data engineering, especially ETL and ELT processes, data pipelines, database management and cloud technologies. I believe the best way to learn is by building things, so I enjoy working on practical projects and learning along the way.
 
-I enjoy building practical projects that combine **data, technology, and problem-solving**.
+I'm always curious about new technologies and looking for opportunities to improve my skills through hands-on experience.
 
-📫 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/jane-njuguna) · [Portfolio](https://jane-njuguna.vercel.app/)
+**Connect with me**
+
+[LinkedIn](https://www.linkedin.com/in/jane-njuguna) | [Portfolio](https://jane-njuguna.vercel.app/)
